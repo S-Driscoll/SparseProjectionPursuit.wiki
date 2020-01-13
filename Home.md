@@ -1,0 +1,3 @@
+# Welcome to the Sparse Projection Pursuit wiki!
+
+This wiki is used to provide documentation for the Sparse Projection Pursuit method ([Link to repository](https://github.com/S-Driscoll/SparseProjectionPursuit)). A manuscript describing the method and demonstrating its success on a diverse set of multivariate chemical data sets was published in Analytical Chemistry in 2019 ([Link to paper](https://pubs.acs.org/doi/abs/10.1021/acs.analchem.9b03166))
